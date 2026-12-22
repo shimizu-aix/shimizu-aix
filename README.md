@@ -20,3 +20,4 @@ Python / FastAPI / AWSで、生成AIを評価・承認・運用できる業務�
 
 - Blog: https://kes-kai.com
 - note: https://note.com/kes_kai
+- Instagram: https://www.instagram.com/kes_kai88
